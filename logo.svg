@@ -1,0 +1,6 @@
+<html>
+<style>
+   div{min-height:1em;}
+</style>
+<body>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;32&quot; height=&quot;32&quot; viewBox=&quot;0 0 32 32&quot;&gt;<br/>  &lt;circle cx=&quot;16&quot; cy=&quot;16&quot; r=&quot;15&quot; fill=&quot;#8b5cf6&quot; stroke=&quot;#fbbf24&quot; stroke-width=&quot;1.5&quot;/&gt;<br/>  &lt;text x=&quot;16&quot; y=&quot;20&quot; font-family=&quot;Arial&quot; font-size=&quot;8&quot; font-weight=&quot;bold&quot; fill=&quot;#fff&quot; text-anchor=&quot;middle&quot;&gt;NLAT&lt;/text&gt;<br/>&lt;/svg&gt;</body>
+</html>
